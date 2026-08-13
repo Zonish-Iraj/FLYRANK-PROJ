@@ -9,4 +9,4 @@ JavaScript
 Git and GitHub
 
 ## Project Status
-In development.
+On going.

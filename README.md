@@ -1,12 +1,10 @@
 # FLYRANK-PROJ
-flyrank project repository
-
-A front-end engineering capstone project.
+A front-end engineering capstone project for **FlyRank** — a web experience built with HTML, CSS, and JavaScript.
 ## Tech Stack
-HTML5
-CSS3
-JavaScript
-Git and GitHub
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
 
 ## Project Status
-On going.
+Ongoing.
